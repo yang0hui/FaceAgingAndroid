@@ -1,0 +1,41 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Build outputs
+/build/
+/app/build/
+/faceaging-lib/build/
+
+# Gradle
+/.gradle/
+gradle-app.setting
+
+# Local configuration
+local.properties
+
+# Android Studio
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# Native build cache
+/.cxx/
+/app/.cxx/
+
+# Release
+/app/release/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Keystore
+*.jks
+*.keystore
